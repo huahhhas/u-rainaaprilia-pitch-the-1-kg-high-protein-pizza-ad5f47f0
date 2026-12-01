@@ -7,6 +7,9 @@ Standard library only.
 
 import os
 
+# Protein math (approx, per 100 g): Greek yogurt 10 g, self-raising flour
+# 10 g, low-fat mozzarella 24 g, chicken breast 31 g -> 30 + 30 + 36 + 62
+# = ~158 g protein for the ~1 kg pizza; the pitch says "around 150 g".
 PITCH = (
     "One kilo of pizza, around 150 g of protein, zero compromise. "
     "Start with a two-ingredient crust: 300 g Greek yogurt kneaded with "
@@ -15,8 +18,8 @@ PITCH = (
     "melts into golden pools. Top with 200 g seasoned chicken breast, "
     "sliced thin, plus spinach and a drizzle of olive oil. "
     "Bake at 220 C for 18 minutes until the crust blisters and the cheese "
-    "bubbles. A whole kilo of pizza that tastes like a treat, not a chore, "
-    "from any home oven."
+    "bubbles, then slice it hot. A whole kilo of pizza that tastes like a "
+    "treat, not a chore, from any home oven."
 )
 
 
